@@ -1,0 +1,9 @@
+{
+  "name": "放课后专注部",
+  "short_name": "专注部",
+  "start_url": "./index.html#/",
+  "display": "standalone",
+  "background_color": "#f7f9fc",
+  "theme_color": "#eaf7ff",
+  "icons": []
+}
